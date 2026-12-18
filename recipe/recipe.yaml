@@ -1,13 +1,13 @@
 context:
-  version: "0.2.198"
+  version: "0.2.199"
 
 package:
   name: claude-agent-sdk
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/2a/92/2281bcb97649a522e1b5cc399c228b85bf848de8a9746ad699c9c966b20e/claude_agent_sdk-${{ version }}.tar.gz
-  sha256: 15692ada296e5be6108db27a4609550a127c541b825348326f2366ba8c88cc56
+  url: https://files.pythonhosted.org/packages/7c/b9/e9dbeabe707580b48be1343fe42e9f111879a0edc6af8ef8862cd74f9fec/claude_agent_sdk-${{ version }}.tar.gz
+  sha256: 88d372eb67a46f765ec48a7cf8ce661409906d7ff2e774d12501bb6bd4030321
 
 build:
   noarch: python
