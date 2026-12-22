@@ -1,13 +1,13 @@
 context:
-  version: "0.2.200"
+  version: "0.2.201"
 
 package:
   name: claude-agent-sdk
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/2b/77/e84a39df2479c34d4a4b8b0371b175036a627934f86a82fd4d23f51fd880/claude_agent_sdk-${{ version }}.tar.gz
-  sha256: bc3d07fb0597def9b53e18eaf3f2abd9f6358220617e431e8e3bb4ce23ca880c
+  url: https://files.pythonhosted.org/packages/38/94/599a2d34213a8a894ab5a70ad98aa11a8780f69f278affd2763ae8eebb30/claude_agent_sdk-${{ version }}.tar.gz
+  sha256: eee3a27687488bdb16ca7389dd6a0b0d7e8210b82da621275869ebd784bc40bc
 
 build:
   noarch: python
@@ -23,7 +23,6 @@ requirements:
     - anyio >=4.0.0
     - mcp >=1.23.0,<3.0.0
     - python >=${{ python_min }}
-    - typing_extensions >=4.0.0
     - sniffio >=1.0.0
     - jsonschema >=4.20.0
 tests:
